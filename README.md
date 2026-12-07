@@ -1,5 +1,7 @@
 # moisturemodes
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24957331.svg)](https://doi.org/10.5281/zenodo.24957331)
+
 This repository contains the analysis code used by Rios-Berrios and Rotunno (2026) in which they analyze advective disturbances (ADs) and find evidence of synoptic-scale moisture modes.
 
 ## Contents
@@ -35,7 +37,11 @@ Python 3 with `numpy`, `scipy`, `xarray`, `pandas`, `matplotlib`, and PyNGL (`Ng
 The scripts and notebooks expect MPAS aquaplanet output that is not included here. File paths are set inside each script and notebook and will need to be changed to run elsewhere. The scripts should work on any latitude-longitude data interpolated to isobaric surfaces, though the user might need to change coordinate and variable names.
 
 ## Citation
+If you use this code, please cite the paper and the archived code:
+
 Rios-Berrios, R., and R. Rotunno, 2026: Evidence of Synoptic-Scale Moisture Modes in a Convection-Permitting Aquaplanet Experiment. J. Atmos. Sci., e260054, https://doi.org/10.1175/JAS-D-26-0054.1
+
+Rios-Berrios, R., 2026: moisturemodes: Analysis code for Rios-Berrios and Rotunno (2026) (v1.0.0). Zenodo, https://doi.org/10.5281/zenodo.24957331
 
 ## References
 Adames Corraliza, Á. F., and V. C. Mayta, 2024: The Stirring Tropics: Theory of Moisture Mode–Hadley Cell Interactions. J. Climate, 37, 1383–1401, https://doi.org/10.1175/JCLI-D-23-0147.1
