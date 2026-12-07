@@ -19,7 +19,7 @@ These scripts read MPAS output on isobaric levels (`uzonal_isobaric`, `umeridion
 | `ADs-analysis-filtered+eddy_fields.ipynb` | Analysis of ADs using wave-filtered and total eddy fields; non-AD eddies (e.g., Kelvin waves) taken as the difference |
 | `diagnosing_eddy_meridional_vorticity_advection.ipynb` | Diagnosis of the eddy meridional vorticity advection term |
 | `counting_overlap_ADs+KelvinWaves.ipynb` | Matching ADs with nearby Kelvin waves |
-| `plot_base_state.ipynb` | Base state of the aquaplanet simulation, compared with Fig. 3 of ACM24 |
+| `plot_base_state.ipynb` | Base state of the aquaplanet simulation, compared with Fig. 3 of Adames Corraliza and Mayta (2024; ACM24) |
 
 ### Helper modules
 | Module | Description |
@@ -35,4 +35,7 @@ Python 3 with `numpy`, `scipy`, `xarray`, `pandas`, `matplotlib`, and PyNGL (`Ng
 The scripts and notebooks expect MPAS aquaplanet output that is not included here. File paths are set inside each script and notebook and will need to be changed to run elsewhere. The scripts should work on any latitude-longitude data interpolated to isobaric surfaces, though the user might need to change coordinate and variable names.
 
 ## Citation
-Rios-Berrios, R., and R. Rotunno, 2026: Evidence of Synoptic-Scale Moisture Modes in a Convection-Permitting Aquaplanet Experiment. J. Atmos. Sci., , e260054, https://doi.org/10.1175/JAS-D-26-0054.1
+Rios-Berrios, R., and R. Rotunno, 2026: Evidence of Synoptic-Scale Moisture Modes in a Convection-Permitting Aquaplanet Experiment. J. Atmos. Sci., e260054, https://doi.org/10.1175/JAS-D-26-0054.1
+
+## References
+Adames Corraliza, Á. F., and V. C. Mayta, 2024: The Stirring Tropics: Theory of Moisture Mode–Hadley Cell Interactions. J. Climate, 37, 1383–1401, https://doi.org/10.1175/JCLI-D-23-0147.1
