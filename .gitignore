@@ -14,3 +14,5 @@
 !README.md
 !LICENSE
 !.zenodo.json
+!defineColormaps.py
+!cpt_convert.py

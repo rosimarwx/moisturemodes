@@ -258,10 +258,14 @@ def calculate_horizontal_vorticity_advection_4d(ds):
     return ds
 
 # ------ call the function
-#pth='/glade/derecho/scratch/rberrios/projects/ongoing/moisturemode_mpasaqua/'
-#fname = pth+'/diags3d_global_nospinup_r1440x720.nc'
-pth = '/glade/campaign/mmm/dpm/rberrios/glade_scratch/MPAS_APE/aqua_sstmax10N/TC_3km/latlon/'
-fname = 'diags3d_global_nospinup_r3600x1800.nc'
+# Directory containing the MPAS output. To set it, create a file named
+# local_paths.py next to this code containing: pth = '/your/data/dir/'
+try:
+    from local_paths import pth
+except ImportError:
+    pth = '/path/to/MPAS/output/'
+fname = pth+'/diags3d_global_nospinup_r1440x720.nc'
+# fname = 'diags3d_global_nospinup_r3600x1800.nc'
 
 minLat = -20
 maxLat = 20

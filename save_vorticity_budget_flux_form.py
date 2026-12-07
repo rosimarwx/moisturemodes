@@ -152,7 +152,12 @@ def calculate_vorticity_budget_flux_form_4D(ds):
     return ds
 
 # ------ call the function
-pth='/glade/derecho/scratch/rberrios/projects/ongoing/moisturemode_mpasaqua/'
+# Directory containing the MPAS output. To set it, create a file named
+# local_paths.py next to this code containing: pth = '/your/data/dir/'
+try:
+    from local_paths import pth
+except ImportError:
+    pth = '/path/to/MPAS/output/'
 fname = pth+'/diags3d_global_nospinup_r1440x720.nc'
 
 minLat = -20

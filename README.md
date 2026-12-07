@@ -29,12 +29,20 @@ These scripts read MPAS output on isobaric levels (`uzonal_isobaric`, `umeridion
 | `functions_mpas_aqua.py` | General utilities for the MPAS aquaplanet analysis (wave filtering of fields, ITCZ diagnostics, Hovmöller plots, etc.) |
 | `waveFilter.py` | Wavenumber–frequency filter (`kf_filter`), written by Jared Rennie based on NCL code by Carl Schreck |
 | `kf_filter_plus_PCF_projection.py` | Space–time filter with PCF projection, adapted by Rosimar Rios-Berrios from the code above |
+| `defineColormaps.py` | Custom colormaps used in the figures |
+| `cpt_convert.py` | Reads GMT `.cpt` color palette files; required by `defineColormaps.py` |
 
 ## Requirements
 Python 3 with `numpy`, `scipy`, `xarray`, `pandas`, `matplotlib`, and PyNGL (`Ngl`, needed by `functions_mpas_aqua.py`).
 
 ## Data
-The scripts and notebooks expect MPAS aquaplanet output that is not included here. File paths are set inside each script and notebook and will need to be changed to run elsewhere. The scripts should work on any latitude-longitude data interpolated to isobaric surfaces, though the user might need to change coordinate and variable names.
+The scripts and notebooks expect MPAS aquaplanet output that is not included here. To point the code to your data, create a file named `local_paths.py` in the same folder as the code, containing:
+
+```python
+pth = '/your/data/dir/'
+```
+
+If this file is missing, the code uses the placeholder `/path/to/MPAS/output/`. The scripts should work on any latitude-longitude data interpolated to isobaric surfaces, though the user might need to change coordinate and variable names.
 
 ## Citation
 If you use this code, please cite the paper and the archived code:
