@@ -1,0 +1,6 @@
+# Ignore everything by default; add files explicitly
+*
+!.gitignore
+!save_qv_budget_and_residual.py
+!save_vorticity_budget_flux_form.py
+!save_vorticity_budget_residual.py
