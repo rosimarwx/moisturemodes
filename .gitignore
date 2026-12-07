@@ -3,8 +3,11 @@
 !.gitignore
 !save_qv_budget_and_residual.py
 !save_vorticity_budget_flux_form.py
-!save_vorticity_budget_residual.py
+!save_vorticity_budget_and_residual.py
 !ADs-analysis-filtered+eddy_fields.ipynb
 !diagnosing_eddy_meridional_vorticity_advection.ipynb
 !counting_overlap_ADs+KelvinWaves.ipynb
 !plot_base_state.ipynb
+!functions_mpas_aqua.py
+!waveFilter.py
+!kf_filter_plus_PCF_projection.py
