@@ -1,0 +1,38 @@
+# moisturemodes
+
+This repository contains the analysis code used by Rios-Berrios and Rotunno (2026) in which they analyze advective disturbances (ADs) and find evidence of synoptic-scale moisture modes.
+
+## Contents
+
+### Budget scripts
+These scripts read MPAS output on isobaric levels (`uzonal_isobaric`, `umeridional_isobaric`, `omg_isobaric`, `qv_isobaric`), compute budget terms, and save them to netCDF.
+
+| Script | Description |
+|---|---|
+| `save_vorticity_budget_and_residual.py` | Vorticity budget terms and residual |
+| `save_vorticity_budget_flux_form.py` | Vorticity budget in flux form |
+| `save_qv_budget_and_residual.py` | Water vapor (qv) budget terms and residual |
+
+### Notebooks
+| Notebook | Description |
+|---|---|
+| `ADs-analysis-filtered+eddy_fields.ipynb` | Analysis of ADs using wave-filtered and total eddy fields; non-AD eddies (e.g., Kelvin waves) taken as the difference |
+| `diagnosing_eddy_meridional_vorticity_advection.ipynb` | Diagnosis of the eddy meridional vorticity advection term |
+| `counting_overlap_ADs+KelvinWaves.ipynb` | Matching ADs with nearby Kelvin waves |
+| `plot_base_state.ipynb` | Base state of the aquaplanet simulation, compared with Fig. 3 of ACM24 |
+
+### Helper modules
+| Module | Description |
+|---|---|
+| `functions_mpas_aqua.py` | General utilities for the MPAS aquaplanet analysis (wave filtering of fields, ITCZ diagnostics, Hovmöller plots, etc.) |
+| `waveFilter.py` | Wavenumber–frequency filter (`kf_filter`), written by Jared Rennie based on NCL code by Carl Schreck |
+| `kf_filter_plus_PCF_projection.py` | Space–time filter with PCF projection, adapted by Rosimar Rios-Berrios from the code above |
+
+## Requirements
+Python 3 with `numpy`, `scipy`, `xarray`, `pandas`, `matplotlib`, and PyNGL (`Ngl`, needed by `functions_mpas_aqua.py`).
+
+## Data
+The scripts and notebooks expect MPAS aquaplanet output that is not included here. File paths are set inside each script and notebook and will need to be changed to run elsewhere. The scripts should work on any latitude-longitude data interpolated to isobaric surfaces, though the user might need to change coordinate and variable names.
+
+## Citation
+Rios-Berrios, R., and R. Rotunno, 2026: Evidence of Synoptic-Scale Moisture Modes in a Convection-Permitting Aquaplanet Experiment. J. Atmos. Sci., , e260054, https://doi.org/10.1175/JAS-D-26-0054.1
