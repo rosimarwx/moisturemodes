@@ -1,6 +1,6 @@
 # moisturemodes
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24957331.svg)](https://doi.org/10.5281/zenodo.24957331)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24957984.svg)](https://doi.org/10.5281/zenodo.24957984)
 
 This repository contains the analysis code used by Rios-Berrios and Rotunno (2026) in which they analyze advective disturbances (ADs) and find evidence of synoptic-scale moisture modes.
 
@@ -49,7 +49,7 @@ If you use this code, please cite the paper and the archived code:
 
 Rios-Berrios, R., and R. Rotunno, 2026: Evidence of Synoptic-Scale Moisture Modes in a Convection-Permitting Aquaplanet Experiment. J. Atmos. Sci., e260054, https://doi.org/10.1175/JAS-D-26-0054.1
 
-Rios-Berrios, R., 2026: moisturemodes: Analysis code for Rios-Berrios and Rotunno (2026) (v1.0.0). Zenodo, https://doi.org/10.5281/zenodo.24957331
+Rios-Berrios, R., 2026: moisturemodes: Analysis code for Rios-Berrios and Rotunno (2026) (v1.0.1). Zenodo, https://doi.org/10.5281/zenodo.24957984
 
 ## References
 Adames Corraliza, Á. F., and V. C. Mayta, 2024: The Stirring Tropics: Theory of Moisture Mode–Hadley Cell Interactions. J. Climate, 37, 1383–1401, https://doi.org/10.1175/JCLI-D-23-0147.1
