@@ -39,3 +39,6 @@ Rios-Berrios, R., and R. Rotunno, 2026: Evidence of Synoptic-Scale Moisture Mode
 
 ## References
 Adames Corraliza, Á. F., and V. C. Mayta, 2024: The Stirring Tropics: Theory of Moisture Mode–Hadley Cell Interactions. J. Climate, 37, 1383–1401, https://doi.org/10.1175/JCLI-D-23-0147.1
+
+## License
+This code is released under the [MIT License](LICENSE).

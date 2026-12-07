@@ -1,0 +1,28 @@
+{
+  "title": "moisturemodes: Analysis code for Rios-Berrios and Rotunno (2026)",
+  "description": "Analysis code used by Rios-Berrios and Rotunno (2026), \"Evidence of Synoptic-Scale Moisture Modes in a Convection-Permitting Aquaplanet Experiment\" (J. Atmos. Sci.), to analyze advective disturbances (ADs) in MPAS aquaplanet simulations. Includes scripts that compute vorticity and water vapor budgets, analysis notebooks, and helper modules for wavenumber-frequency filtering.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Rios-Berrios, Rosimar",
+      "affiliation": "NSF National Center for Atmospheric Research"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "moisture modes",
+    "advective disturbances",
+    "aquaplanet",
+    "MPAS",
+    "tropical waves",
+    "vorticity budget"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1175/JAS-D-26-0054.1",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    }
+  ]
+}
